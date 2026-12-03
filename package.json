@@ -75,5 +75,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true,
+    "core-js@3.49.0": true,
+    "core-js-pure@3.49.0": true
   }
 }
