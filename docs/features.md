@@ -1,0 +1,39 @@
+## Feature tour
+
+### Limit switch
+ On the top left, the button **Endstop status** refresh the state of the 2 limit switches and display limit switch state just beside the **Endstop status** button.
+
+Endstop X axis
+
+| Status  | meaning                                                               |
+|---------|-----------------------------------------------------------------------|
+| **????**    | unknown, you need to refresh the state with **Endstop status** button |
+| **On**      | The bottom carriage hit the limit switch on the right                 |
+| **Off**     | The bottom carriage do not hit the bottom carriage                    |
+
+Endstop Y axis (paper)
+
+| Status  | meaning                                                               |
+|---------|-----------------------------------------------------------------------|
+| **????**    | unknown, you need to refresh the state with **Endstop status** button |
+| **On**      | A sheet of paper is present in the embosser                           |
+| **Off**     | There is no sheet of paper under the limit switch                     |
+
+
+### Homing
+
+ Homing an axis is the action where the device use the motor of an axis to move and gently activate / deactivate the limit switch to set the 0 of the axis. You can home X and Y one axis at a time, or the 2 axis. Please note that the device has no idea of the carriage position before a homing course.
+
+ ![The homing interface with 3 buttons](./img/homing.png)
+
+ | Button  | Action                                                               |
+ |---------|-----------------------------------------------------------------------|
+ | **Home X**    | Start a homing course on the **X** axis. Embossing head will move toward the endswitch, gently bump on it the stop |
+ | **Home Y**      | If paper is not loaded the device will load the paper and run a homing course. If paper is loaded, the device unload it until it can gently bump on the top edge of the sheet |                           |
+ | **Home XY**  | Home the **X** axis, then the **Y** axis |                     |
+
+
+### Moving embossing head
+You can use the interface to interact with the device's motors. X Motor will move the embossing head from the left to the right. Y motor will move the paper sheet forward or backward.
+
+### Make a dot
