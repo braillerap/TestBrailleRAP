@@ -34,6 +34,17 @@ Endstop Y axis (paper)
 
 
 ### Moving embossing head
-You can use the interface to interact with the device's motors. X Motor will move the embossing head from the left to the right. Y motor will move the paper sheet forward or backward.
+ You can use the interface to interact with the device's motors. X Motor will move the embossing head from the left to the right. Y motor will move the paper sheet forward or backward.
+
+ ![The buttons to move embossing head or paper sheet](./img/moveaxis.png)
+
+ | **Buttons** | **Action**                                                              |
+ |-------------|-------------------------------------------------------------------------|
+ | **X--**     | Move the embossing head 10 mm toward left side                          |
+ | **X-**      | Move the embossing head 1 mm toward left side                           |
+ | **X+**      | Move the embossing head 1 mm toward right side                          |
+ | **X++**     | Move the embossing head 10 mm toward right side                         |
+
+
 
 ### Make a dot
