@@ -45,6 +45,28 @@ Endstop Y axis (paper)
  | **X+**      | Move the embossing head 1 mm toward right side                          |
  | **X++**     | Move the embossing head 10 mm toward right side                         |
 
-
+```{note}
+Please note that BrailleRAP not allow you to move outside the print area, you may need to achieve a homing course to set the 0 position of each axis before using any move button. 
+```
 
 ### Make a dot
+ You can use the **Make a dot** button to activate the solenoid and pinch the paper between the bottom Braille stylus and the top anvil. This will emboss a single dot on the paper sheet at the embossing head position.
+
+ ![The make a dot button](./img/makedot.png)
+
+### Speed and Acceleration
+ You can use the speed and acceleration select boxes to change the BrailleRAP movement speed and acceleration.
+
+ ![Select boxes to change speed and acceleration](./img/speed-accel.png)
+
+ ```{note}
+ Speed and Acceleration parameters apply to all head or paper move, with the move command button, or with the test files.
+ ```
+
+ ### Test files
+ **TestBrailleRAP** host a few example file to quickly emboss an example or a validation file to test the BrailleRAP device and the Braille quality.
+
+ ![Test files selection and sending](./img/testfiles.png)
+
+ 
+
