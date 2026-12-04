@@ -3,6 +3,8 @@
 ### Limit switch
  On the top left, the button **Endstop status** refresh the state of the 2 limit switches and display limit switch state just beside the **Endstop status** button.
 
+![The endstop button](./img/endstop.png)
+
 Endstop X axis
 
 | Status  | meaning                                                               |
@@ -68,5 +70,5 @@ Please note that BrailleRAP not allow you to move outside the print area, you ma
 
  ![Test files selection and sending](./img/testfiles.png)
 
- 
+
 
