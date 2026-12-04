@@ -3,6 +3,14 @@
 ![TestBrailleRAP main screen](./img/screen_all.png)
 
 ### Connect / Disconnect
+Before using the software features, you need to establish the serial communication with the device. Select the **communication port** in the select box, and use the **Connect** button to communicate with the BrailleRAP.
+
+If you don't see the communication port with the BrailleRAP, maybe you have plugged the USB cable after starting the software. You can use the **Refresh** button to refresh the communication port list.
+
+
+![The com port selection and connection/deconnection buttons](./img/connect.png)
+
+
 
 ### Limit switch
  On the top left, the button **Endstop status** refresh the state of the 2 limit switches and display limit switch state just beside the **Endstop status** button.
