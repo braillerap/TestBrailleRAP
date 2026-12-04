@@ -1,5 +1,9 @@
 ## Feature tour
 
+![TestBrailleRAP main screen](./img/screen_all.png)
+
+### Connect / Disconnect
+
 ### Limit switch
  On the top left, the button **Endstop status** refresh the state of the 2 limit switches and display limit switch state just beside the **Endstop status** button.
 
