@@ -1,6 +1,6 @@
-# Introduction
+# TestBrailleRAP
 
-## Présentation
+## Quickstart
 
 **TestBrailleRAP** is a tool to help validate or diagnose [**BrailleRAP**](https://www.braillerap.org) devices. **TestBrailleRAP** provide several feature to test limit switch, homing, and motors. It also provide some test scenarios for Braille quality validation.
 

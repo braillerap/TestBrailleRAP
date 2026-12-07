@@ -10,12 +10,12 @@ Welcome on TestBrailleRAP end user manual
    :maxdepth: 3
 
    introduction
-   
+   features
    sourcecode
    licence
     
 
-.. index:: introduction,features,basicfeatures,toolbar,advise,sourcecode, licence
+.. index:: introduction,features,sourcecode, licence
 
 Last update: |today|
 
