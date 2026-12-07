@@ -5,11 +5,10 @@
 ### Connect / Disconnect
 Before using the software features, you need to establish the serial communication with the device. Select the **communication port** in the select box, and use the **Connect** button to communicate with the BrailleRAP.
 
-If you don't see the communication port with the BrailleRAP, maybe you have plugged the USB cable after starting the software. You can use the **Refresh** button to refresh the communication port list.
+If you don't see the communication port with the BrailleRAP, maybe you have plugged the USB cable after starting the software. You can use the **Refresh COM** button to refresh the communication port list.
 
 
 ![The com port selection and connection/deconnection buttons](./img/connect.png)
-
 
 
 ### Limit switch
@@ -78,9 +77,13 @@ Please note that BrailleRAP not allow you to move outside the print area, you ma
  ```
 
  ### Test files
- **TestBrailleRAP** host a few example file to quickly emboss an example or a validation file to test the BrailleRAP device and the Braille quality.
+ **TestBrailleRAP** host a few example files to quickly emboss an example or a validation file. The main objective is to test the BrailleRAP device and check the Braille quality.
 
  ![Test files selection and sending](./img/testfiles.png)
 
 
-
+ | File                      | Purpose                                                                                |
+ |---------------------------|----------------------------------------------------------------------------------------|
+ | hello_world               | A single line of Braille to start a quick test. The BrailleRAP will home the X axis, then home the Y axis (which detect the paper sheet top edge) and print the message "hello world" in Braille, the text is translated with the English UEB Braille table.    |
+ | elephant                  | A more complex document with a vector image of an elephant and the word "elephant" in English UEB Braille. |                                                                                       |
+ | validation test           | A series of horizontal and vertical line, associated with some Braille in English UEB Braille.      |
